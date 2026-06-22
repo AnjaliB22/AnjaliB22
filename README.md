@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋, I'm Anjali Bhadoriya
 
-<!--
-**AnjaliB22/AnjaliB22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE Student | Full Stack Developer | Building AI-Powered Web Applications
 
-Here are some ideas to get you started:
+* 🎓 Final Year B.Tech CSE Student at ITM University, Gwalior
+* 💻 Building Full Stack and AI-powered web applications
+* 🌱 Currently learning Data Structures & Algorithms
+* 🚀 Interested in Full Stack Development, AI, and Real-Time Systems
+* 📍 Gwalior, Madhya Pradesh, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Languages**
+
+* Python
+* C
+* JavaScript
+
+**Frontend**
+
+* React.js
+* HTML5
+* CSS3
+* Tailwind CSS
+
+**Backend**
+
+* Node.js
+* Express.js
+
+**Database**
+
+* MongoDB
+* MySQL
+
+**Tools**
+
+* Git
+* GitHub
+* Postman
+* VS Code
+
+## Connect With Me
+
+* GitHub: https://github.com/AnjaliB22
+* LinkedIn: https://www.linkedin.com/in/anjali-bhadoriya-54b551313
