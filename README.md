@@ -6,7 +6,6 @@
 * 💻 Building Full Stack and AI-powered web applications
 * 🌱 Currently learning Data Structures & Algorithms
 * 🚀 Interested in Full Stack Development, AI, and Real-Time Systems
-* 📍 Gwalior, Madhya Pradesh, India
 
 ## Tech Stack
 
